@@ -1,0 +1,37 @@
+{
+  "title": "The Lantern",
+  "take_seconds": 8,
+  "start_seconds": 0,
+  "style": "Cinematic warm watercolor-inspired animation, purposeful motion and soft evening light.",
+  "output": {"width": 1280, "height": 720, "fps": 24},
+  "generation": {"provider": "Your video generator", "model": "Selected model", "outputs": 1},
+  "budget": {"unit": "credits", "limit": 100, "estimated_cost_per_output": 10},
+  "speakers": {
+    "narrator": "Warm conversational storyteller, natural English delivery",
+    "explorer": "Curious young adult voice, expressive but restrained"
+  },
+  "takes": [
+    {
+      "id": "T001",
+      "scene": "The arrival",
+      "duration_seconds": 6,
+      "reference": "Character and village reference frames",
+      "visual": "A traveler crosses a quiet village square at dusk while lanterns begin to glow. Follow the traveler with a slow tracking camera.",
+      "sound": "Soft footsteps, distant wind and natural ambience.",
+      "dialogue": [
+        {"speaker": "narrator", "start": 1, "end": 4.5, "text": "Every journey begins with a little courage."}
+      ]
+    },
+    {
+      "id": "T002",
+      "scene": "The discovery",
+      "duration_seconds": 8,
+      "reference": "Previous end frame and traveler reference",
+      "visual": "The traveler discovers a small glowing lantern in a doorway. Camera moves gently closer as the lantern sways.",
+      "sound": "Fabric, soft breeze and wood creaking.",
+      "dialogue": [
+        {"speaker": "explorer", "start": 2, "end": 4, "text": "Look at that light!", "delivery": "Quiet surprise."}
+      ]
+    }
+  ]
+}

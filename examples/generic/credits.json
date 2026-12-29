@@ -1,0 +1,9 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "cards": [
+    {"title": "The Lantern", "lines": ["An original short film"], "clip": "T002_v01.mp4", "duration_seconds": 6},
+    {"title": "Thank you for watching", "lines": ["Written and directed by Your Name", "Music and production credits"], "duration_seconds": 5}
+  ]
+}
